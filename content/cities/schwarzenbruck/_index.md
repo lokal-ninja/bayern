@@ -1,6 +1,6 @@
 ---
 title: Schwarzenbruck
 url: /schwarzenbruck/
-latitude: 49.357
-longitude: 11.258
+latitude: 49.358
+longitude: 11.257
 ---

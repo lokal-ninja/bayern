@@ -1,5 +1,5 @@
 ---
-title: "HAAR creativ"
+title: "Haar creativ"
 url: /muenchen/haar-creativ/
 shop: Friseur
 ---

@@ -1,6 +1,6 @@
 ---
 title: Bruckberg
 url: /bruckberg/
-latitude: 48.533
-longitude: 12.028
+latitude: 48.512
+longitude: 12.012
 ---

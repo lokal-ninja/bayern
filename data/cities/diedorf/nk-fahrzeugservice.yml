@@ -7,5 +7,5 @@ city: Diedorf
 street: Hauptstraße
 housenumber: "64"
 phone: +49 8238 60030
-opening_hours: Mo-Th 07:30-12:00,13:00-17:00; Fr 07:30-12:00,13:00-15:00
-website: ""
+opening_hours: Mo-Th 07:30-12:00,13:00-17:00; Fr 07:30-12:00,13:00-15:00; Sa-Su off
+website: https://www.nk-fahrzeugservice.de/

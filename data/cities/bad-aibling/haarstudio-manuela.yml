@@ -7,5 +7,5 @@ city: Bad Aibling
 street: Münchner Straße
 housenumber: "3"
 phone: +49 8061 8361
-opening_hours: Tu-Fr 08:00-18:00; Sa 08:00-12:00; PH,Su,Mo off
+opening_hours: Tu,We,Fr 08:00-18:00, Th 08:00-17:00, Sa 08:00-12:00; PH,Su,Mo off
 website: https://www.manuela-haarstudio.de/

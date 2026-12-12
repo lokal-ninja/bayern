@@ -7,5 +7,5 @@ city: Landshut
 street: Dreifaltigkeitsplatz
 housenumber: "7"
 phone: +49 871 29701
-opening_hours: ""
+opening_hours: Mo,Tu,Th 09:00-13:00,14:00-18:00; We 09:00-13:00; Fr 09:00-13:00,14:00-16:00
 website: https://hochban.de/

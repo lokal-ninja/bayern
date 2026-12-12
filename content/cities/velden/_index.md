@@ -1,6 +1,6 @@
 ---
 title: Velden
 url: /velden/
-latitude: 49.613
-longitude: 11.511
+latitude: 48.366
+longitude: 12.254
 ---

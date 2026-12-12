@@ -1,6 +1,6 @@
 ---
 title: Moosthenning
 url: /moosthenning/
-latitude: 48.67
-longitude: 12.468
+latitude: 48.677
+longitude: 12.498
 ---

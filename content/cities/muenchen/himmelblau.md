@@ -1,5 +1,5 @@
 ---
-title: "himmelblau"
+title: "Himmelblau"
 url: /muenchen/himmelblau/
-shop: Raumausstattung
+shop: Bestattungen
 ---

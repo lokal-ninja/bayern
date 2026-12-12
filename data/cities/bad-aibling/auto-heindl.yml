@@ -7,5 +7,6 @@ city: Bad Aibling
 street: Carl-von-Ossietzky-Straße
 housenumber: "12"
 phone: +49 8061 38 98 340
-opening_hours: Mo-Fr 07:30-12:00,13:00-18:00; Sa 09:00-13:00; PH off
+opening_hours: Mo-Th 07:30-12:00,13:00-18:00, Fr 07:30-12:00,13:00-16:00; Sa,Su,PH
+    off
 website: https://auto-heindl.go1a.de
