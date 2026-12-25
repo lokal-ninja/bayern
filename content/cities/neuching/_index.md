@@ -1,6 +1,6 @@
 ---
 title: Neuching
 url: /neuching/
-latitude: 48.244
-longitude: 11.792
+latitude: 48.257
+longitude: 11.846
 ---

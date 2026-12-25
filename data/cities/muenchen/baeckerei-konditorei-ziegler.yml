@@ -7,5 +7,5 @@ city: München
 street: Isartorplatz
 housenumber: "6"
 phone: ""
-opening_hours: Mo-Sa 06:00-14:00
+opening_hours: Mo-Fr 06:00-16:00; Sa 07:00-13:00; Su,PH 08:00-11:30
 website: ""

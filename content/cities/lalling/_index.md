@@ -1,6 +1,6 @@
 ---
 title: Lalling
 url: /lalling/
-latitude: 48.836
-longitude: 13.106
+latitude: 48.845
+longitude: 13.139
 ---
